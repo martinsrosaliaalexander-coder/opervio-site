@@ -5,6 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Opervio Solutions | Estúdio de sites e sistemas web</title>
   <meta name="description" content="Estúdio digital: landing pages, sites institucionais, sistemas web sob medida e automações com design premium e foco em conversão." />
+  <link rel="icon" type="image/png" href="assets/logo-opervio.png" />
+  <link rel="apple-touch-icon" href="assets/logo-opervio.png" />
+  <meta name="theme-color" content="#08090b" />
+  <link rel="canonical" href="https://opervio.com.br/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Opervio Solutions" />
+  <meta property="og:title" content="Opervio Solutions | Estúdio de sites e sistemas web" />
+  <meta property="og:description" content="Landing pages, sites institucionais, sistemas web sob medida e automações com design premium e foco em conversão." />
+  <meta property="og:url" content="https://opervio.com.br/" />
+  <meta property="og:image" content="https://opervio.com.br/assets/logo-opervio.png" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Opervio Solutions | Estúdio de sites e sistemas web" />
+  <meta name="twitter:description" content="Landing pages, sites institucionais e sistemas web sob medida, com foco em conversão." />
+  <meta name="twitter:image" content="https://opervio.com.br/assets/logo-opervio.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -240,11 +255,13 @@
       .login-mock{grid-template-columns:1fr}
       .login-visual{min-height:148px}
     }
+      @media (prefers-reduced-motion: reduce){ .reveal{opacity:1; transform:none; transition:none} html{scroll-behavior:auto} }
   </style>
+  <noscript><style>.reveal{opacity:1; transform:none}</style></noscript>
 </head>
 <body>
   <div class="sidebar-overlay"></div>
-  <aside class="mobile-sidebar" aria-hidden="true">
+  <aside class="mobile-sidebar" id="menu-mobile" aria-hidden="true">
     <div class="sidebar-head">
       <img src="assets/logo-opervio.png" alt="Opervio Solutions" />
       <button class="close-sidebar" aria-label="Fechar menu">✕</button>
@@ -272,7 +289,7 @@
         <a href="#vitrine">Vitrine</a>
         <a href="#contato" class="btn btn-accent btn-sm" style="color:#fff">Solicitar orçamento</a>
       </nav>
-      <button class="menu-toggle" aria-label="Abrir menu">
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
       </button>
     </div>
@@ -458,8 +475,8 @@
     <section id="portfolio" class="section">
       <div class="container portfolio-grid">
         <div class="stack reveal">
-          <div class="shot"><img src="assets/portfolio-iasmim.png" alt="Projeto Dra. Iasmim Borges" /></div>
-          <div class="shot"><img src="assets/scn-controle.png" alt="Sistema SCN Controle" /></div>
+          <div class="shot"><img loading="lazy" decoding="async" src="assets/portfolio-iasmim.png" alt="Projeto Dra. Iasmim Borges" /></div>
+          <div class="shot"><img loading="lazy" decoding="async" src="assets/scn-controle.png" alt="Sistema SCN Controle" /></div>
         </div>
         <div class="portfolio-copy reveal">
           <div>
@@ -490,7 +507,7 @@
         </div>
         <div class="grid grid-2 reveal">
           <article class="sys-card featured">
-            <div class="sys-media"><img src="assets/crm-agro.jpg" alt="CRM Agro — plataforma de gestão para o agronegócio" /></div>
+            <div class="sys-media"><img loading="lazy" decoding="async" src="assets/crm-agro.jpg" alt="CRM Agro — plataforma de gestão para o agronegócio" /></div>
             <div class="sys-body">
               <span class="sys-tag">Plataforma própria Opervio</span>
               <h3>CRM Agro — gestão para o agronegócio</h3>
@@ -510,7 +527,7 @@
             </div>
           </article>
           <article class="sys-card">
-            <div class="sys-media logo"><img src="assets/fenix-logo.png" alt="Associação Fênix Karatê-Dô" /></div>
+            <div class="sys-media logo"><img loading="lazy" decoding="async" src="assets/fenix-logo.png" alt="Associação Fênix Karatê-Dô" /></div>
             <div class="sys-body">
               <span class="sys-tag">Projeto em desenvolvimento</span>
               <h3>Associação Fênix Karatê-Dô</h3>
@@ -537,7 +554,7 @@
         </div>
         <div class="grid grid-2 reveal">
           <article class="sys-card">
-            <div class="sys-media"><img src="assets/demo-odonto.png" alt="Demo landing page odontológica" /></div>
+            <div class="sys-media"><img loading="lazy" decoding="async" src="assets/demo-odonto.png" alt="Demo landing page odontológica" /></div>
             <div class="sys-body">
               <span class="sys-tag">Conceito · saúde</span>
               <h3>Clínica odontológica</h3>
@@ -545,7 +562,7 @@
             </div>
           </article>
           <article class="sys-card">
-            <div class="sys-media"><img src="assets/demo-personal.png" alt="Demo landing page personal trainer" /></div>
+            <div class="sys-media"><img loading="lazy" decoding="async" src="assets/demo-personal.png" alt="Demo landing page personal trainer" /></div>
             <div class="sys-body">
               <span class="sys-tag">Conceito · performance</span>
               <h3>Personal trainer premium</h3>
@@ -620,7 +637,7 @@
         </nav>
       </div>
       <div class="footer-legal">
-        <span>© 2026 Opervio Solutions. Todos os direitos reservados.</span>
+        <span>© <span id="ano-atual">2026</span> Opervio Solutions. Todos os direitos reservados.</span>
         <span>atendimento@opervio.com.br · (11) 98742-4682</span>
       </div>
     </div>
@@ -640,12 +657,13 @@
     const sidebar = document.querySelector('.mobile-sidebar');
     const overlay = document.querySelector('.sidebar-overlay');
     const closeBtn = document.querySelector('.close-sidebar');
-    const open = () => { sidebar.classList.add('open'); overlay.classList.add('open'); sidebar.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; };
-    const close = () => { sidebar.classList.remove('open'); overlay.classList.remove('open'); sidebar.setAttribute('aria-hidden','true'); document.body.style.overflow=''; };
+    const open = () => { if (menuBtn) menuBtn.setAttribute('aria-expanded','true'); sidebar.classList.add('open'); overlay.classList.add('open'); sidebar.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; };
+    const close = () => { if (menuBtn) menuBtn.setAttribute('aria-expanded','false'); sidebar.classList.remove('open'); overlay.classList.remove('open'); sidebar.setAttribute('aria-hidden','true'); document.body.style.overflow=''; };
     if (menuBtn) menuBtn.addEventListener('click', open);
     if (closeBtn) closeBtn.addEventListener('click', close);
     if (overlay) overlay.addEventListener('click', close);
     document.querySelectorAll('.mobile-sidebar a').forEach(a => a.addEventListener('click', close));
+    const anoEl = document.getElementById('ano-atual'); if (anoEl) anoEl.textContent = new Date().getFullYear();
     window.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
   </script>
 </body>
